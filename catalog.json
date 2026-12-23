@@ -1,0 +1,30 @@
+{
+  "schema": 2,
+  "entries": [
+    {
+      "id": "reactor",
+      "type": "support",
+      "name": "Reactor",
+      "file": "Reactor.dll",
+      "versions": []
+    },
+    {
+      "id": "miraapi",
+      "type": "support",
+      "name": "MiraAPI",
+      "file": "MiraAPI.dll",
+      "versions": []
+    },
+    {
+      "id": "projetmogus",
+      "type": "mod",
+      "name": "Projet Mogus",
+      "file": "ProjetMogus.dll",
+      "summary": {
+        "fr": "Mod Among Us : nouveaux rôles, cartes retouchées et réglages plus fins pour l'hôte.",
+        "en": "Among Us mod: new roles, reworked maps and finer host settings."
+      },
+      "versions": []
+    }
+  ]
+}
