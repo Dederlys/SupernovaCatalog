@@ -6,14 +6,28 @@
       "type": "support",
       "name": "Reactor",
       "file": "Reactor.dll",
-      "versions": []
+      "versions": [
+        {
+          "version": "2.5.1-ci.435-supernova.2",
+          "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/reactor-2.5.1-ci.435-supernova.2/Reactor.dll",
+          "sha256": "cb7352cff1d4e1130833c962ff03ca0ae15ed68d36fab026f893de4d9bbf690c",
+          "size": 173056
+        }
+      ]
     },
     {
       "id": "miraapi",
       "type": "support",
       "name": "MiraAPI",
       "file": "MiraAPI.dll",
-      "versions": []
+      "versions": [
+        {
+          "version": "0.6.1",
+          "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/miraapi-0.6.1/MiraAPI.dll",
+          "sha256": "ab53044f0ba0262b82563133e315a243f9c5d35e00be42deceae9e7eec166ba1",
+          "size": 2724864
+        }
+      ]
     },
     {
       "id": "projetmogus",
@@ -24,7 +38,232 @@
         "fr": "Mod Among Us : nouveaux rôles, cartes retouchées et réglages plus fins pour l'hôte.",
         "en": "Among Us mod: new roles, reworked maps and finer host settings."
       },
-      "versions": []
+      "versions": [
+        {
+          "version": "0.1.13",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.13/ProjetMogus.dll",
+              "sha256": "2f95f72f74548bcd63922eb83bdf133c24c7988b2f3573f0eb6a2c237ddf4a8f",
+              "size": 1915904
+            }
+          ]
+        },
+        {
+          "version": "0.1.12",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.12/ProjetMogus.dll",
+              "sha256": "df57071e1ae6f1773b8bb3a3b1892312d6330514a6feec7c7ed8deee20d43160",
+              "size": 1903616
+            }
+          ]
+        },
+        {
+          "version": "0.1.11",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.11/ProjetMogus.dll",
+              "sha256": "73efa49cf0359b25a909ea9fadcb1343a456f82f9a214553b7b84996a21b92bf",
+              "size": 1861120
+            }
+          ]
+        },
+        {
+          "version": "0.1.10",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.10/ProjetMogus.dll",
+              "sha256": "e54f6f785f386e4e374c67355305ec6fe06e759d0dcefcaac22102d557ea06c9",
+              "size": 1841664
+            }
+          ]
+        },
+        {
+          "version": "0.1.9",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.9/ProjetMogus.dll",
+              "sha256": "8950b4ce686e50de3cbeba0a6567fea6ee766ae61636579ccb42176a2121e1d7",
+              "size": 1516032
+            }
+          ]
+        },
+        {
+          "version": "0.1.8",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.8/ProjetMogus.dll",
+              "sha256": "75fd64e8d75a10b4ea224e390771c4c6dc7bbefe0302b4de1336d5105a5247ae",
+              "size": 1509376
+            }
+          ]
+        },
+        {
+          "version": "0.1.7",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.7/ProjetMogus.dll",
+              "sha256": "00f138ef5b5f80e48183c728f50ac10d06716c34461e820c745491463cae7d45",
+              "size": 1507840
+            }
+          ]
+        },
+        {
+          "version": "0.1.6",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.6/ProjetMogus.dll",
+              "sha256": "4a9b1a0636a677d579e20ea1e6e633af5258e3e446ae541d264f7251b54a9812",
+              "size": 1501696
+            }
+          ]
+        },
+        {
+          "version": "0.1.5",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.5/ProjetMogus.dll",
+              "sha256": "190f6a057b85909d4feb60cfb42747a34ee1348442834cba4013423db520936b",
+              "size": 1211904
+            }
+          ]
+        },
+        {
+          "version": "0.1.4",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.4/ProjetMogus.dll",
+              "sha256": "7dbbfc50228c90b1179abd7fb9cc20173e2e137100b3a1f501e0bfa9785b8ed9",
+              "size": 1209344
+            }
+          ]
+        },
+        {
+          "version": "0.1.3",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.3/ProjetMogus.dll",
+              "sha256": "6bee586507eec3581b3d1801c0b728dcce9ade33514ebf5520b913892c410431",
+              "size": 1098752
+            }
+          ]
+        },
+        {
+          "version": "0.1.2",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.2/ProjetMogus.dll",
+              "sha256": "86403000115d4f56eb0f3dfad252f49c6c90c2c90a1c2eae0e964ef85d7c4f98",
+              "size": 1063936
+            }
+          ]
+        },
+        {
+          "version": "0.1.1",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.1/ProjetMogus.dll",
+              "sha256": "35af7cba93f0a9706037c031066e8091423e06fec50f12a3dc03c7f0754cd4ce",
+              "size": 1043456
+            }
+          ]
+        },
+        {
+          "version": "0.1.0",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.0/ProjetMogus.dll",
+              "sha256": "26f9bd8cd256779dfb182956c5554f6ad28e12b363efb2d8b2a402f69ba68468",
+              "size": 1015808
+            }
+          ]
+        }
+      ]
     }
   ]
 }
