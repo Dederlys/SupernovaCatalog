@@ -40,6 +40,29 @@
       },
       "versions": [
         {
+          "version": "0.1.21",
+          "requires": {
+            "reactor": "2.5.1-ci.435-supernova.2",
+            "miraapi": "0.6.1"
+          },
+          "editions": [
+            {
+              "id": "og",
+              "name": "OG",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.21/ProjetMogus-OG.dll",
+              "sha256": "bc46fd20ad1233c64f64e9e4302eebbe743407b473c61d4ead70d0bca3cd4c40",
+              "size": 2027008
+            },
+            {
+              "id": "starlight",
+              "name": "Starlight",
+              "url": "https://github.com/Dederlys/SupernovaCatalog/releases/download/projetmogus-0.1.21/ProjetMogus-Starlight.dll",
+              "sha256": "6ccd681109a4860f62e089814cea5c9f213395c00a0d6e0f62cf899cdc481b6e",
+              "size": 2417664
+            }
+          ]
+        },
+        {
           "version": "0.1.20",
           "requires": {
             "reactor": "2.5.1-ci.435-supernova.2",
